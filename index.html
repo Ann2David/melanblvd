@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #2B1A18; color: #fff; }
+        .wide-heading { letter-spacing: -0.05em; line-height: 0.9; }
+        .rounded-custom { border-radius: 3rem; }
+
+
+
+/* Elements start invisible and slightly lower */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+/* This class is added by JavaScript when you scroll */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  
+}
+
+
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.product-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 30px;
+}
+
+.quick-add {
+  position: absolute;
+  bottom: -50px;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: var(--primary-dark);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: bottom 0.3s ease;
+}
+
+.image-wrapper:hover .quick-add {
+  bottom: 0;
+}
+
+.product-details {
+  padding: 20px;
+  text-align: left;
+}
+
+.category {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <nav class="flex items-center justify-between mb-12 px-4">
+        <div class="flex items-center gap-2">
+            <span class="text-2xl font-bold tracking-tighter">✦ MELAN BLVD</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm">
+            <a href="#products" class="hover:text-white">Products</a>
+            <a href="#shades" class="hover:text-white">Shades</a>
+            <a href="#beauty" class="hover:text-white">Beauty</a>
+            
+        </div>
+        <div class="flex items-center gap-4">
+            <div class="p-2 border border-gray-800 rounded-full"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg></div>
+            <div class="p-2 border border-gray-800 rounded-full"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg></div>
+            <a href="#contact" class="bg-transparent border border-gray-800 px-4 py-2 rounded-full text-sm flex items-center gap-2">
+                Contact Us <span class="text-xs">✉</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="grid grid-cols-12 gap-6">
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col justify-between mt-32 reveal">
+            <div class="pt-10">
+                <h1 class="text-7xl md:text-8xl font-black wide-heading mb-8 ">
+                    THE<br>FUTURE OF<br>AFRICAN BEAUTY
+                </h1>
+                <p class=" max-w-xs text-sm mb-8 leading-relaxed">
+                   Our formulas are crafted to enhance naturally rich undertones with buildable pigments,
+soft-glow finishes, and shades designed for African skin. Beauty that feels premium,
+looks effortless, and celebrates every complexion.
+                </p>
+                
+                <button class="flex items-center gap-4 bg-[#ffd6e9] text-black pl-6 pr-2 py-2 rounded-full font-bold group">
+                    EXPLORE COLLECTION
+                    <div class="bg-black text-white p-3 rounded-full group-hover:rotate-45 transition-transform">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </div>
+                </button>
+            </div>
+
+            <div class="mt-12 bg-[#ffd6e9] rounded-custom p-8 flex gap-6 items-center text-black overflow-hidden relative min-h-[250px]">
+                <div class="w-1/2 space-y-4">
+                    <h3 class="font-bold text-sm leading-tight tracking-tighter">ROOTED IN AFRICA, WORN EVERYWHERE.</h3>
+                    <button class="px-6 py-2 border border-gray-300 rounded-full text-xs font-bold uppercase tracking-widest">Discover</button>
+                </div>
+                <div class="w-1/2 flex flex-col gap-2">
+                    <img src="melan2.jpg" class="rounded-2xl shadow-lg" alt="Headphones">
+                </div>
+            </div>
+        </div>
+
+        <div class="hidden lg:flex col-span-1 flex-col justify-end gap-4 pb-4">
+            <div class="w-16 h-16 rounded-full border border-gray-800 flex items-center justify-center p-2 bg-zinc-900 overflow-hidden">
+                <img src="shade4.jpeg" alt="prod">
+            </div>
+            <div class="w-16 h-16 rounded-full border border-gray-800 flex items-center justify-center p-2 bg-zinc-900 overflow-hidden">
+                <img src="model3.jpeg" alt="prod">
+            </div>
+            <div class="w-16 h-16 rounded-full border border-gray-800 flex items-center justify-center p-2 bg-zinc-900 overflow-hidden">
+                <img src="product5.jpeg" alt="prod">
+            </div>
+        </div>
+
+        <div class="col-span-12 lg:col-span-6 relative">
+            <div class="bg-zinc-200 rounded-custom h-full overflow-hidden relative">
+                <div class="absolute top-8 right-8 w-16 h-16 bg-[#ffd6e9] rounded-full flex items-center justify-center">
+                    <svg class="w-6 h-6 text-black -rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+                <img src="melan.jpeg" class="w-full h-full" alt="african woman">
+            </div>
+        </div>
+
+    </main>
+
+    <section class="mt-32 pb-20 mt-32 reveal" id="products">
+    <div class="grid grid-cols-12 gap-8 items-end mb-16">
+        <div class="col-span-12 lg:col-span-7">
+            <span class="text-[#ffd6e9] uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Our Product</span>
+            <h2 class="text-5xl md:text-7xl font-black wide-heading leading-none">
+                LUXURY<br> <span class="text-[#ffd6e9]">CRAFTED</span> FOR <br> OUR TONES.
+            </h2>
+        </div>
+        <div class="col-span-12 lg:col-span-5">
+            <p class=" text-lg leading-relaxed border-l border-zinc-800 pl-6">
+                Born in Africa and built for the world, MELAN BLVD celebrates melanin-rich beauty
+                through colors textures and shades that understnads us.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="product1.jpeg" alt="Rich Melanin Foundation" class="product-img">
+        </div>
+        <div class="product-details">
+          <h3 class="product-name">Lip Sticks</h3>
+          
+          <div class="shade-dots">
+            <span class="dot deep-oak"></span>
+            <span class="dot mahogany"></span>
+            <span class="dot ebony"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="product2.jpeg" alt="Sunset Matte Lipstick" class="product-img">
+         
+        </div>
+        <div class="product-details">
+          <h3 class="product-name">Silky Foundation</h3>
+          <div class="shade-dots">
+            <span class="dot burnt-orange"></span>
+            <span class="dot deep-red"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="product3.jpeg" alt="Sunset Matte Lipstick" class="product-img">
+        
+        </div>
+        <div class="product-details">
+          <h3 class="product-name">Eye Shadow</h3>
+          <div class="shade-dots">
+            <span class="dot burnt-orange"></span>
+            <span class="dot deep-red"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="product4.jpeg" alt="Sunset Matte Lipstick" class="product-img">
+         
+        </div>
+        <div class="product-details">
+          <h3 class="product-name">Setting Spray</h3>
+          <div class="shade-dots">
+            <span class="dot burnt-orange"></span>
+            <span class="dot deep-red"></span>
+          </div>
+        </div>
+      </div>
+    
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="product5.jpeg" alt="Sunset Matte Lipstick" class="product-img">
+        </div>
+        <div class="product-details">
+          <h3 class="product-name">MAakeup Set</h3>
+          <div class="shade-dots">
+            <span class="dot burnt-orange"></span>
+            <span class="dot deep-red"></span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+</section>
+
+
+
+<section class="mt-32 px-4 md:px-0 mt-32 reveal" id="shades">
+    <div class="flex justify-between items-end mb-12">
+        <div>
+            <span class="text-[#ffd6e9] uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Our Shades</span>
+            <h2 class="text-4xl md:text-6xl font-black wide-heading leading-none uppercase">Shade matching <br> made easy</h2>
+        </div>
+        <div class="hidden md:block">
+            <p class=" text-sm max-w-[200px] text-right">Clinical grade ingredients. High-fashion finish. Designed for all skin depths.</p>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[auto] md:h-[800px]">
+        
+        <div class="md:col-span-2 md:row-span-2 bg-zinc-900 rounded-custom overflow-hidden group relative min-h-[400px]">
+            <img src="faceshade.jpeg" 
+                 class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" 
+                 alt="Model Makeup Close-up">
+            <div class="absolute bottom-8 left-8">
+                <p class="text-white font-bold tracking-widest text-xs bg-black/50 backdrop-blur-md px-4 py-2 rounded-full border border-white/10">LUMINOUS FOUNDATION / NO. 04</p>
+            </div>
+        </div>
+
+        <div class="md:col-span-1 bg-zinc-900 rounded-custom overflow-hidden group min-h-[250px]">
+            <img src="shade1.jpg" 
+                 class="w-full h-full object-cover   hover:grayscale-0 transition-all duration-500" 
+                 alt="Serum/Foundation bottle">
+        </div>
+
+        <div class="md:col-span-1 bg-zinc-900 rounded-custom overflow-hidden group min-h-[250px]">
+            <img src="newshade1.jpeg" 
+                 class="w-full h-full object-cover hover:grayscale-0 transition-all duration-500" 
+                 alt="Lipstick or cream texture swatch">
+        </div>
+
+        <div class="md:col-span-1 bg-zinc-900 rounded-custom overflow-hidden group min-h-[250px]">
+            <img src="shade2.jpg" 
+                 class="w-full h-full object-cover hover:grayscale-0 transition-all duration-500" 
+                 alt="Lipstick or cream texture swatch">
+        </div>
+        <div class="md:col-span-1 bg-zinc-900 rounded-custom overflow-hidden group min-h-[250px]">
+            <img src="shade5.jpg" 
+                 class="w-full h-full object-cover   hover:grayscale-0 transition-all duration-500" 
+                 alt="Lipstick or cream texture swatch">
+        </div>
+
+    </div>
+</section>
+
+
+<section class="mt-64 max-w-7xl mx-auto px-6 md:px-12 pb-40 mt-32 reveal" id="beauty">
+    
+    <div class="mb-24 border-b border-zinc-900 pb-12">
+        <span class="text-[#ffd6e9] uppercase tracking-[0.4em] text-xs font-bold mb-6 block">Our Muse</span>
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+            <h2 class="text-6xl md:text-8xl font-black wide-heading leading-[0.85] uppercase">
+                AUTHENTIC <br> <span class="text-[#ffd6e9]">CANVAS</span>
+            </h2>
+            <p class=" text-lg max-w-md leading-relaxed">
+                Celebrating the intersection of skin and light. Our muses represent the global spectrum of beauty, shot in raw, unretouched detail.
+            </p>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12">
+        
+        <div class="lg:col-span-7 group">
+            <div class="rounded-custom overflow-hidden bg-zinc-900 aspect-[4/5] relative">
+                <img src="model1.jpeg" 
+                     class="w-full h-fullobject-cover   hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" 
+                     alt="Model Portrait">
+                
+                <div class="absolute top-8 left-8">
+                    <div class="bg-black/20 backdrop-blur-xl border border-white/10 p-4 rounded-2xl">
+                        <p class="text-[10px] uppercase tracking-widest text-zinc-400 mb-1">Product Used</p>
+                        <p class="text-sm font-bold">Melan Blvd</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8">
+                <h3 class="text-2xl font-bold italic tracking-tighter">The Sculpted Look</h3>
+                <p class="text-zinc-500 mt-2">Modeled by Adwoa — Focusing on depth and architectural bone structure.</p>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-between gap-12">
+            
+            <div class="group">
+                <div class="rounded-custom overflow-hidden bg-zinc-900 aspect-square relative">
+                    <img src="model2.jpeg" 
+                         class="w-full h-full object-cover hover:grayscale-0 transition-all duration-1000" 
+                         alt="Model Portrait">
+                </div>
+                <div class="mt-6">
+                    <h3 class="text-xl font-bold italic">The "Bare" Glow</h3>
+                    <p class="text-zinc-500 text-sm mt-1">High-moisture finish for a glass-skin effect.</p>
+                </div>
+            </div>
+
+             
+            <div class="group">
+                <div class="rounded-custom overflow-hidden bg-zinc-900 aspect-square relative">
+                    <img src="model3.jpeg" 
+                         class="w-full h-full object-cover hover:grayscale-0 transition-all duration-1000" 
+                         alt="Model Portrait">
+                </div>
+                <div class="mt-6">
+                    <h3 class="text-xl font-bold italic">The "Bare" Glow</h3>
+                    <p class="text-zinc-500 text-sm mt-1">High-moisture finish for a beautiful lip combo.</p>
+                </div>
+            </div>
+
+
+            
+        </div>
+    </div>
+</section>
+
+
+<section class="mt-64 max-w-7xl mx-auto px-6 md:px-12 pb-32 mt-32 reveal" id="contact">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+        
+        <div class="lg:col-span-5 flex flex-col justify-between">
+            <div>
+                <span class="text-[#ffd6e9] uppercase tracking-[0.4em] text-xs font-bold mb-8 block">Inquiries</span>
+                <h2 class="text-6xl md:text-8xl font-black wide-heading leading-[0.85] uppercase mb-12">
+                    CONNECT <br> WITH <br> <span class="text-[#ffd6e9]">MELAN BLVD</span>
+                </h2>
+                
+                <div class="space-y-8">
+                    <div>
+                        <p class="text-zinc-500 text-xs uppercase tracking-widest mb-2 font-bold">General Support</p>
+                        <p class="text-xl font-medium">melanblvdbeauty.com</p>
+                    </div>
+                    <div>
+                        <p class="text-zinc-500 text-xs uppercase tracking-widest mb-2 font-bold">Press & Media</p>
+                        <p class="text-xl font-medium">press@melanblvd.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 flex gap-6">
+                <a href="#" class="text-zinc-500 hover:text-[#B2F2FF] transition-colors font-bold tracking-widest text-xs uppercase">Instagram</a>
+                <a href="#" class="text-zinc-500 hover:text-[#B2F2FF] transition-colors font-bold tracking-widest text-xs uppercase">TikTok</a>
+                <a href="#" class="text-zinc-500 hover:text-[#B2F2FF] transition-colors font-bold tracking-widest text-xs uppercase">Twitter</a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7">
+            <div class="bg-zinc-900/40 border border-zinc-800 p-8 md:p-12 rounded-custom">
+                <form action="#" class="space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-zinc-500 font-bold ml-4">Full Name</label>
+                            <input type="text" placeholder="Jane Doe" class="w-full bg-zinc-950 border border-zinc-800 rounded-full px-6 py-4 text-sm focus:outline-none focus:border-[#B2F2FF] transition-colors">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-zinc-500 font-bold ml-4">Email Address</label>
+                            <input type="email" placeholder="jane@example.com" class="w-full bg-zinc-950 border border-zinc-800 rounded-full px-6 py-4 text-sm focus:outline-none focus:border-[#B2F2FF] transition-colors">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-zinc-500 font-bold ml-4">Subject</label>
+                        <select class="w-full bg-zinc-950 border border-zinc-800 rounded-full px-6 py-4 text-sm focus:outline-none focus:border-[#B2F2FF] transition-colors appearance-none text-zinc-400">
+                            <option>General Inquiry</option>
+                            <option>Order Support</option>
+                            <option>Wholesale</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-zinc-500 font-bold ml-4">Message</label>
+                        <textarea rows="4" placeholder="How can we help?" class="w-full bg-zinc-950 border border-zinc-800 rounded-[2rem] px-6 py-4 text-sm focus:outline-none focus:border-[#B2F2FF] transition-colors resize-none"></textarea>
+                    </div>
+
+                    <button class="w-full flex justify-between items-center bg-[#ffd6e9] text-black pl-8 pr-4 py-4 rounded-full font-bold group hover:bg-white transition-all">
+                        <span class="tracking-widest text-xs uppercase">Send Message</span>
+                        <div class="bg-black text-white p-2 rounded-full group-hover:rotate-45 transition-transform">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<footer class="mt-64 bg-[#1a1614] border-t border-white/5 pt-24 pb-12 px-6 md:px-12 mt-32 reveal">
+    <div class="max-w-7xl mx-auto">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+            
+            <div class="lg:col-span-5">
+                <h2 class="text-5xl font-black wide-heading tracking-tighter mb-8">✦MELAN BLVD</h2>
+                <p class="text-zinc-400 max-w-sm text-sm leading-relaxed">
+                    Defining the intersection of skin and light. Our formulas are crafted for the modern minimalist who demands clinical precision and architectural beauty.
+                </p>
+            </div>
+
+            <div class="lg:col-span-2 space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-[#ffd6e9] mb-6">Collections</h4>
+                <ul class="space-y-3 text-sm text-zinc-300">
+                    <li><a href="#" class="hover:text-white transition-colors">Complexion</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Sculpting</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Lip Architectural</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Limited Drop</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2 space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-[#ffd6e9] mb-6">Company</h4>
+                <ul class="space-y-3 text-sm text-zinc-300">
+                    <li><a href="#" class="hover:text-white transition-colors">Our Story</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Sustainability</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Store Locator</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-3">
+                <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-[#ffd6e9] mb-6">Stay Connected</h4>
+                <div class="relative">
+                    <input type="email" placeholder="Email Address" 
+                           class="w-full bg-white/5 border-b border-white/20 py-3 text-sm focus:outline-none focus:border-[#B2F2FF] transition-colors placeholder:text-zinc-600">
+                    <button class="absolute right-0 top-1/2 -translate-y-1/2 text-xs font-black uppercase tracking-widest hover:text-[#B2F2FF] transition-colors">
+                        Join
+                    </button>
+                </div>
+                <p class="text-[10px] text-zinc-500 mt-4 leading-relaxed">
+                    Subscribe to receive early access to drops and clinical research updates.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 gap-6">
+            <div class="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-zinc-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors">Shipping</a>
+            </div>
+            
+            <p class="text-[10px] font-bold uppercase tracking-widest text-zinc-600">
+                © 2026 Reson Beauty. All Rights Reserved.
+            </p>
+
+            <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center hover:bg-[#B2F2FF] hover:text-black transition-all cursor-pointer">
+                    <span class="text-[10px]">IG</span>
+                </div>
+                <div class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center hover:bg-[#B2F2FF] hover:text-black transition-all cursor-pointer">
+                    <span class="text-[10px]">TK</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+<script>
+function reveal() {
+  var reveals = document.querySelectorAll(".reveal");
+  for (var i = 0; i < reveals.length; i++) {
+    var windowHeight = window.innerHeight;
+    var elementTop = reveals[i].getBoundingClientRect().top;
+    var elementVisible = 150; // Triggers when 150px into view
+    if (elementTop < windowHeight - elementVisible) {
+      reveals[i].classList.add("active");
+    }
+  }
+}
+
+window.addEventListener("scroll", reveal);
+// Run once on load to show items already in view
+reveal();
+</script>
+</body>
+</html>
